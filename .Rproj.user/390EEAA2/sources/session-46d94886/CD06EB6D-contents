@@ -1,0 +1,78 @@
+project:
+  type: website
+  render: 
+    - index.qmd
+  preview:
+    port: 5001
+    host: 127.0.0.1
+
+website:
+  title: "<strong>Sneha Das</strong><span style='font-size: 0.8em; font-weight: 400; color: #40e0d0; margin-left: 15px; margin-right: 15px;'>Digital Portfolio</span><span style='font-size: 0.8em; font-weight: 300; opacity: 0.65;'>Bioinformatics Professional</span>"
+  site-url: https://sneha-bioinfo.github.io/Sneha_Website/
+  favicon: images/favicon_DNA.png
+  reader-mode: true
+  
+
+  # sidebar alignment
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - text: "About"
+        href: index.qmd
+      - text: "Work Experience"
+        href: index.qmd#work-experience
+      - text: "Skills"
+        href: index.qmd#skills
+      - text: "Scientific Conferences"
+        href: index.qmd#scientific-conferences
+      - text: "Summer School"
+        href: index.qmd#summer-school
+      - text: "MSCA Retreats and trainings"
+        href: index.qmd#msca-networking-retreats
+      - text: "Awards And Scholarships"
+        href: index.qmd#awards-and-scholarships
+      - text: "Education"
+        href: index.qmd#education
+      - text: "Hobbies"
+        href: index.qmd#hobbies
+
+  # global search
+  search: 
+    location: navbar
+    type: overlay
+    copy-button: true
+    show-item-context: true
+
+  #  Top right header icons
+  navbar:
+    tools:
+      - icon: github
+        href: https://github.com/Sneha-bioinfo
+      - icon: linkedin
+        href: https://www.linkedin.com/in/sneha-das-0bb8821a7
+      - icon: envelope
+        href: mailto:snehadas09764@gmail.com
+        aria-label: Email
+    right: 
+      - text: Google Scholar
+        href: https://scholar.google.com/citations?user=fKvDPC8AAAAJ&h=en
+      - text: ORCID
+        href: https://orcid.org/0009-0003-5098-2372 
+      - text: Blog
+        href: https://igotwingsx.blogspot.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRzdgSekx5leHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafEqLoAT-ZZy9wg9kNM4ghYxOtI14ri7hETqjDQtFOp0VFARdtx-65nZ7Atmg_aem_abQI7bkew0maCnKr_HR19w&m=1
+
+  page-footer:
+    left: "<img src='images/favicon_DNA.png' width='50' height='50' style='vertical-align: middle; margin-right: 8px;'> © 2026 Sneha Das"
+
+format:
+  html:
+    theme:
+      light: [flatly]
+      dark: [darkly]
+    mainfont: "EB Garamond, Georgia, serif"
+    monofont: Fira Code, consolas, courier, monospace
+    css: styles.css
+    toc: false
+
+editor: visual
